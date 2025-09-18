@@ -1,0 +1,12 @@
+{
+  "name": "SmoothText",
+  "tree": {
+    "$className": "DataModel",
+
+    "ReplicatedStorage": {
+      "Modules": {
+        "$path": "src/module"
+      }
+    }
+  }
+}
